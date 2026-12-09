@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>M. Hariharan — Data Analyst</title>
+<title>M. Hariharan — Data Engineer</title>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -266,6 +266,7 @@
   .tl-desc { font-size: 14px; color: var(--muted); line-height: 1.78; max-width: 800px; }
   .tl-bullets { list-style: none; padding: 0; }
   .tl-bullets li { font-size: 14px; color: var(--muted); line-height: 1.75; padding-left: 16px; position: relative; margin-bottom: 4px; }
+  .tl-bullets code { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; color: var(--cyan); background: rgba(0,200,232,0.08); padding: 1px 5px; border-radius: 4px; }
   .tl-bullets li::before { content: '→'; position: absolute; left: 0; color: var(--cyan); font-size: 12px; top: 2px; }
 
   /* EDUCATION */
@@ -368,11 +369,13 @@
   <div class="hero-wrap">
     <div class="hero-left">
       <h1 class="hero-name">Hi, I'm M. Hariharan</h1>
-      <div class="hero-role">I'm a <span class="w1">Data</span> <span class="w2">Analyst</span></div>
+      <div class="hero-role">I'm a <span class="w1">Data</span> <span class="w2">Engineer</span></div>
       <p class="hero-desc">
-        B.Tech student at <strong>VIT Chennai</strong> passionate about turning raw data into
-        <strong>actionable insights</strong>. Experienced with Python, SQL, and Power BI through
-        real-world internships at <strong>Samsung R&amp;D</strong> and <strong>Southern Railways</strong>.
+        Data Engineering Intern at <strong>Eucloid Data Solutions</strong> and B.Tech student at
+        <strong>VIT Chennai</strong>. I build reliable pipelines on <strong>Databricks</strong> with
+        PySpark, Spark SQL and Delta Lake, and turn the data into <strong>actionable insights</strong>
+        with Python and Power BI. Previously interned at <strong>Samsung R&amp;D</strong> and
+        <strong>Southern Railways</strong>.
       </p>
       <div class="hero-btns">
         <a href="#contact" class="btn-primary">Get in touch</a>
@@ -397,6 +400,9 @@
     <div class="tool-icon"><div class="tool-icon-box">📗</div><span class="tool-name">Excel</span></div>
     <div class="tool-icon"><div class="tool-icon-box">🗄️</div><span class="tool-name">MySQL</span></div>
     <div class="tool-icon"><div class="tool-icon-box">🌐</div><span class="tool-name">Streamlit</span></div>
+    <div class="tool-icon"><div class="tool-icon-box">🧱</div><span class="tool-name">Databricks</span></div>
+    <div class="tool-icon"><div class="tool-icon-box">⚡</div><span class="tool-name">PySpark</span></div>
+    <div class="tool-icon"><div class="tool-icon-box">🔺</div><span class="tool-name">Delta Lake</span></div>
     <div class="tool-icon"><div class="tool-icon-box">☁️</div><span class="tool-name">Azure</span></div>
     <div class="tool-icon"><div class="tool-icon-box">🤖</div><span class="tool-name">ML</span></div>
   </div>
@@ -430,6 +436,25 @@
       <span class="chip">Classification Models</span>
       <span class="chip">SLAM</span>
       <span class="chip">Azure Data Fundamentals</span>
+      <span class="chip">Databricks</span>
+      <span class="chip">PySpark</span>
+      <span class="chip">Spark SQL</span>
+      <span class="chip">Delta Lake</span>
+      <span class="chip">ETL / ELT Pipelines</span>
+      <span class="chip">Medallion Architecture</span>
+      <span class="chip">Auto Loader</span>
+      <span class="chip">Lakeflow Declarative Pipelines</span>
+      <span class="chip">Incremental Loads (MERGE / Upsert)</span>
+      <span class="chip">Data Quality &amp; Validation</span>
+      <span class="chip">Data Modeling</span>
+      <span class="chip">Job Orchestration</span>
+      <span class="chip">Unity Catalog</span>
+      <span class="chip">Data Governance</span>
+      <span class="chip">Performance Tuning (OPTIMIZE, Clustering)</span>
+      <span class="chip">Snowflake</span>
+      <span class="chip">Lakehouse Federation</span>
+      <span class="chip">pytest</span>
+      <span class="chip">Playwright</span>
     </div>
   </div>
 </section>
@@ -439,6 +464,28 @@
   <div class="section-wrap">
     <h2 class="section-title fade-in">Projects</h2>
     <div class="projects-grid">
+
+      <a class="project-card fade-in" href="https://github.com/Hariharan2M4/databricks-expense-tracker" target="_blank">
+        <div class="project-img">
+
+          <img src="Heart.jpg" alt="Expense_tracker.png"> 
+          <div class="pi-badge">New</div>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Databricks Expense Tracker — Data Engineering Pipeline</div>
+          <div class="project-desc">End-to-end medallion (bronze/silver/gold) pipeline on Databricks that turns messy bank and credit-card exports into clean, categorized spending data. Auto Loader ingestion, Lakeflow Declarative Pipelines with data-quality expectations and a quarantine table, idempotent MERGE de-duplication (299 raw rows → 272 unique, 0 inserts on re-run), rule + AI categorization, and a file-triggered Databricks Job with budget alerts. Served through an AI/BI dashboard and Genie, governed with Unity Catalog grants, column masks and row filters.</div>
+          <div class="project-footer">
+            <div class="project-tags-row">
+              <span class="project-tag">Databricks</span>
+              <span class="project-tag">PySpark</span>
+              <span class="project-tag">Delta Lake</span>
+              <span class="project-tag">Spark SQL</span>
+              <span class="project-tag">Unity Catalog</span>
+            </div>
+            <span class="arrow-link">↗</span>
+          </div>
+        </div>
+      </a>
 
       <a class="project-card fade-in" href="https://github.com/Hariharan2M4/heart-disease-app" target="_blank">
         <div class="project-img">
@@ -546,6 +593,22 @@
   <div class="section-wrap">
     <h2 class="section-title fade-in">Experience</h2>
     <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="tl-header">
+          <div class="tl-icon">🧱</div>
+          <div class="tl-role">Data Engineering Intern — Eucloid Data Solutions</div>
+          <span class="badge b-inter">Internship</span>
+          <div class="tl-date">Aug 2026 – Present</div>
+        </div>
+        <ul class="tl-bullets">
+          <li>Developed an incremental payroll ingestion pipeline on Databricks for a US healthcare client: Spark SQL <code>MERGE</code> upserts into Delta, hash-based change detection, 4 parameterized backfill modes and audit logging.</li>
+          <li>Built a 19-test data-quality notebook validating a Snowflake-to-Databricks load (Lakehouse Federation, 23 tables) for freshness, nulls, duplicates, referential integrity and watermark drift.</li>
+          <li>Refactored a monolithic RBAC validation notebook into 4 Databricks Job tasks gated by condition tasks and task values, exposing previously masked failures; generated mock data for 61 UAT scenarios across 25 exception rules.</li>
+          <li>Automated end-to-end testing of the payroll QC Databricks App with pytest and Playwright (88 checks).</li>
+        </ul>
+      </div>
 
       <div class="timeline-item">
         <div class="timeline-dot"></div>
